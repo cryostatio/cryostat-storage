@@ -1,6 +1,6 @@
 ARG SEAWEED_VERSION=4.57
 
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1796198050@sha256:7e9e550cff08de263c70e4808b5d93d3cc9efd371e23e5ef2700919896696609 AS builder
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1796766406@sha256:737372cd5a3c4df27e642c932737787c1374241ba616b1dea5277e1a8264f252 AS builder
 ARG SEAWEED_VERSION
 RUN dnf install -y go git make gettext \
     && pushd /root \
